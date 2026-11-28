@@ -1,0 +1,21 @@
+# --- Data: downloaded files are rebuilt by the ingest scripts, so never commit them ---
+data/
+*.duckdb
+*.duckdb.wal
+
+# --- Secrets: real keys live only in .env on your machine ---
+.env
+
+# --- Python ---
+.venv/
+__pycache__/
+*.pyc
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Office lock files (created while Excel / Power BI files are open) ---
+~$*
+
+# --- macOS ---
+.DS_Store
